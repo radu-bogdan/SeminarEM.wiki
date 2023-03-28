@@ -12,6 +12,7 @@ For our next trick, we will spin the rotor and compute the magnetostatic problem
 
 * **DG** methods [1]
 
+
 ## Bibliography
 
 
