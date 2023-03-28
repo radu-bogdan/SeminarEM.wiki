@@ -1,5 +1,5 @@
 
-%# <div align="center">Seminar "Simulation of electrical machines" <br> SoSe 23 <br> v1.2</div>
+[//]:# <div align="center">Seminar "Simulation of electrical machines" <br> SoSe 23 <br> v1.2</div>
 
 
 ## Model problem
