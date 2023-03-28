@@ -1,7 +1,7 @@
 For our next trick, we want to spin the rotor and compute the magnetostatic problem for multiple rotation angles.
 There are several methods in the literature that we can choose from to achieve this behavior, such as
 
-* The **lock-step** method [5]
+* The **lock-step** method [5,6]
 
 * The **moving band**/**sliding mesh** method [2]
 
@@ -24,3 +24,5 @@ There are several methods in the literature that we can choose from to achieve t
 [4] - [1995 - Tsukerman - Accurate computation of 'ripple solutions' on moving FE meshes](https://ieeexplore.ieee.org/document/376307)
 
 [5] - [1998 - Emson - Modelling eddy currents induced by rotating systems](https://ieeexplore.ieee.org/document/717599)
+
+[6] - [1988 - PrestonReeceSangha - Induction motor analysis by time-stepping techniques](https://ieeexplore.ieee.org/document/43959)
