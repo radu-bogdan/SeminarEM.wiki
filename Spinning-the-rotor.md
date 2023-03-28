@@ -5,7 +5,7 @@ There are several methods in the literature that we can choose from to achieve t
 
 * The **moving band**/**sliding mesh** method [2]
 
-* **Lagrange multipliers**
+* **Lagrange multipliers** [7]
 
 * **Mortar** methods [2]
 
@@ -26,3 +26,5 @@ There are several methods in the literature that we can choose from to achieve t
 [5] - [1998 - Emson - Modelling eddy currents induced by rotating systems](https://ieeexplore.ieee.org/document/717599)
 
 [6] - [1988 - PrestonReeceSangha - Induction motor analysis by time-stepping techniques](https://ieeexplore.ieee.org/document/43959)
+
+[7] - [1990 - RodgerLaiLeonard - Coupled elements for problems involving movement](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=106375)
