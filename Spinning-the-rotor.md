@@ -22,3 +22,5 @@ There are several methods in the literature that we can choose from to achieve t
 [2] - [2001 - BuffaMadayRapetti - A sliding mesh-mortar method for a two dimensional eddy currents model of electric engines](https://www.esaim-m2an.org/articles/m2an/abs/2001/02/m2an0037/m2an0037.html)
 
 [3] - [2010 - LangeHenrotteHameyer - A variational formulation for nonconforming sliding interfaces in FE analysis of EMs](https://ieeexplore.ieee.org/document/5512932?tp=&arnumber=5512932&contentType=Journals%20%26%20Magazines)
+
+[4] - [1995 - Tsukerman - Accurate computation of 'ripple solutions' on moving FE meshes](https://ieeexplore.ieee.org/document/376307)
