@@ -1,7 +1,7 @@
 For our next trick, we want to spin the rotor and compute the magnetostatic problem for multiple rotation angles.
 There are several methods in the literature that we can choose from to achieve this behavior, such as
 
-* The **lock-step** method
+* The **lock-step** method [5]
 
 * The **moving band** method
 
@@ -17,10 +17,12 @@ There are several methods in the literature that we can choose from to achieve t
 
 
 
-[1] - [2001 - AlottoBertoniPerugia - DG FEM for the simulation of rotating EMs](https://www.emerald.com/insight/content/doi/10.1108/03321640110383320/full/html?skipTracking=true)
+[1] - [2001 - AlottoBertoniPerugia - Discontinuous FEM for the simulation of rotating EMs](https://www.emerald.com/insight/content/doi/10.1108/03321640110383320/full/html?skipTracking=true)
 
 [2] - [2001 - BuffaMadayRapetti - A sliding mesh-mortar method for a two dimensional eddy currents model of electric engines](https://www.esaim-m2an.org/articles/m2an/abs/2001/02/m2an0037/m2an0037.html)
 
 [3] - [2010 - LangeHenrotteHameyer - A variational formulation for nonconforming sliding interfaces in FE analysis of EMs](https://ieeexplore.ieee.org/document/5512932?tp=&arnumber=5512932&contentType=Journals%20%26%20Magazines)
 
 [4] - [1995 - Tsukerman - Accurate computation of 'ripple solutions' on moving FE meshes](https://ieeexplore.ieee.org/document/376307)
+
+[5] - [1998 - Emson - Modelling eddy currents induced by rotating systems](https://ieeexplore.ieee.org/document/717599)
