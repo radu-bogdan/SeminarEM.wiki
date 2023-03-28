@@ -3,13 +3,11 @@ There are several methods in the literature that we can choose from to achieve t
 
 * The **lock-step** method [5]
 
-* The **moving band** method
+* The **moving band**/**sliding mesh** method [2]
 
 * **Lagrange multipliers**
 
 * **Mortar** methods [2]
-
-* The **sliding mesh** method [2]
 
 * **DG** methods [1]
 
