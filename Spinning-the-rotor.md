@@ -3,7 +3,7 @@ There are several methods in the literature that we can choose from to achieve t
 
 * The **lock-step** method [5,6]
 
-* The **moving band**/**sliding mesh** method [2]
+* The **moving band** method [8]
 
 * **Lagrange multipliers** [7]
 
@@ -28,3 +28,5 @@ There are several methods in the literature that we can choose from to achieve t
 [6] - [1988 - PrestonReeceSangha - Induction motor analysis by time-stepping techniques](https://ieeexplore.ieee.org/document/43959)
 
 [7] - [1990 - RodgerLaiLeonard - Coupled elements for problems involving movement](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=106375)
+
+[8] - [1992 - Sadowski - Finite element torque calculation in electrical machines while considering the movement](https://ieeexplore.ieee.org/document/123957)
