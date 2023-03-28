@@ -18,3 +18,5 @@ There are several methods in the literature that we can choose from to achieve t
 
 
 [1] - [2001 - AlottoBertoniPerugia - DG FEM for the simulation of rotating EMs](https://www.emerald.com/insight/content/doi/10.1108/03321640110383320/full/html?skipTracking=true)
+
+[2] - [2001 - BuffaMadayRapetti - A sliding mesh-mortar method for a two dimensional eddy currents model of electric engines](https://www.esaim-m2an.org/articles/m2an/abs/2001/02/m2an0037/m2an0037.html)
