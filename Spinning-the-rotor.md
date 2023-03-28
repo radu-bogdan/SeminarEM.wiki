@@ -12,6 +12,9 @@ For our next trick, we will spin the rotor and compute the magnetostatic problem
 
 * **DG** methods [1]
 
+## Workflow
+
+Adapt your code from last week and compute the magnetostatic solution for multiple angles. For simplicity, set the current $j=0$ for now. Also remember to rotate the orientation of the magnets as well, as you are rotating the... rotor.
 
 ## Bibliography
 
