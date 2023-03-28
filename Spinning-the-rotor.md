@@ -1,7 +1,6 @@
 # Modelling the motion
 
-For our next trick, we want to spin the rotor and compute the magnetostatic problem for multiple rotation angles.
-There are several methods in the literature that we can choose from to achieve this behavior, such as
+For our next trick, we will spin the rotor and compute the magnetostatic problem for multiple rotation angles. There are several methods in the literature that we can choose from to achieve this behavior, such as
 
 * The **lock-step** method [5,6]
 
