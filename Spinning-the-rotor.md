@@ -8,7 +8,7 @@ For our next trick, we will spin the rotor and compute the magnetostatic problem
 
 * **Lagrange multipliers** [3,7]
 
-* **Mortar** methods [2]
+* (Nit**Mortar** methods [2]
 
 * **DG** methods [1]
 
@@ -35,3 +35,5 @@ Adapt your code from last week and compute the magnetostatic solution for multip
 [7] - [1990 - RodgerLaiLeonard - Coupled elements for problems involving movement](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=106375)
 
 [8] - [1992 - Sadowski - Finite element torque calculation in electrical machines while considering the movement](https://ieeexplore.ieee.org/document/123957)
+
+[9] - [2012 - Schöberl - Nitsche-type Mortaring for Maxwell’s Equations (talk)](https://www.asc.tuwien.ac.at/~schoeberl/wiki/talks/talk_maxwell_nitsche.pdf)
