@@ -8,7 +8,7 @@ For our next trick, we will spin the rotor and compute the magnetostatic problem
 
 * **Lagrange multipliers** [3,7]
 
-* (Nit**Mortar** methods [2]
+* (Nitsche-type) **Mortar** methods [2,9]
 
 * **DG** methods [1]
 
