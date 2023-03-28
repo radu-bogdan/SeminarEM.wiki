@@ -3,9 +3,9 @@ There are several methods in the literature that we can choose from to achieve t
 
 * The **lock-step** method [5,6]
 
-* The **moving band** method [8]
+* The **moving band**/**sliding surface** method [4,8]
 
-* **Lagrange multipliers** [7]
+* **Lagrange multipliers** [3,7]
 
 * **Mortar** methods [2]
 
