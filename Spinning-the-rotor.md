@@ -6,9 +6,9 @@ For our next trick, we will spin the rotor and compute the magnetostatic problem
 
 * The **moving band**/**sliding surface** method [4,8]
 
-* **Lagrange multipliers** [3,7]
+* **Lagrange multipliers** [3,7] (Nepomuk & Co.)
 
-* (Nitsche-type) **Mortar** methods [2,9] <span style="color:blue">Josef, Felix, Michael W, Eva</span>.
+* (Nitsche-type) **Mortar** methods [2,9] (Josef, Felix, Michael W, Eva).
 
 * **DG** methods [1]
 
