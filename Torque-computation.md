@@ -10,3 +10,7 @@ After computing the magnetostatic solution (for multiple rotation angles), the n
 For an overview of these methods, also see [1].
 
 [1] - [1992 - Sadowski - Finite element torque calculation in electrical machines while considering the movement](https://ieeexplore.ieee.org/document/123957)
+
+[2] - [1984 - CoulombMeunier - Finite element implementation of virtual work principle for magnetic or electric force and torque computation
+](https://ieeexplore.ieee.org/document/1063232)
+
