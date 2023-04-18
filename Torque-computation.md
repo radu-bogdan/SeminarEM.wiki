@@ -4,8 +4,8 @@ After computing the magnetostatic solution (for multiple rotation angles), the n
 
 * Magnetic **(co)energy derivation**
 * Torque computation by using the **Maxwell stress tensor**
-* **Arkkio's** method
-* Coulomb's **virtual work**
+* **Arkkio's** method [3]
+* Coulomb's **virtual work** [2]
 
 For an overview of these methods, also see [1].
 
@@ -13,4 +13,7 @@ For an overview of these methods, also see [1].
 
 [2] - [1984 - CoulombMeunier - Finite element implementation of virtual work principle for magnetic or electric force and torque computation
 ](https://ieeexplore.ieee.org/document/1063232)
+
+[3] - [1987 - Arkkio - Analysis of Induction Motors Based on the Numerical Solution of the Magnetic Field and Circuit Equations
+](http://lib.tkk.fi/Diss/198X/isbn951226076X)
 
