@@ -6,3 +6,7 @@ After computing the magnetostatic solution (for multiple rotation angles), the n
 * Torque computation by using the **Maxwell stress tensor**
 * **Arkkio's** method
 * Coulomb's **virtual work**
+
+For an overview of these methods, also see [1].
+
+[1] - [1992 - Sadowski - Finite element torque calculation in electrical machines while considering the movement](https://ieeexplore.ieee.org/document/123957)
