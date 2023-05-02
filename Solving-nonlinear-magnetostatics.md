@@ -7,8 +7,8 @@
 We want to solve the nonlinear magnetostatics problem 
 
 $$\begin{aligned}
-\operatorname{curl}h &= j, \qquad  \text{in } \Omega, \\
-\operatorname{div}b &= 0, \qquad \text{in } \Omega, \\
+\text{curl}\ h &= j, \qquad  \text{in } \Omega, \\
+\text{div}\ b &= 0, \qquad \text{in } \Omega, \\
 n \cdot b &= 0, \qquad \text{on } \partial\Omega, 
 \end{aligned}$$
 
