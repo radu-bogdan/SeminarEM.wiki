@@ -19,8 +19,6 @@ For an overview of these methods, also see [1].
 
 Eggshell-method:
 
-[4] - [2004 - Henrotte - THE EGGSHELL APPROACH FOR THE COMPUTATION
-OF ELECTROMAGNETIC FORCES IN 2D AND 3D](https://orbi.uliege.be/bitstream/2268/29071/1/pub_1132.pdf)
+[4] - [2004 - Henrotte - The Eggshell approach for the computation of electromagnetic forces in 2d and 3d](https://orbi.uliege.be/bitstream/2268/29071/1/pub_1132.pdf)
 
-[5] - [2010 - Henrotte - Electromagnetic force computation
-with the Eggshell method](http://bib.iem.rwth-aachen.de/IEMpublications/AltesBib/2010FHEggshell.pdf)
+[5] - [2010 - Henrotte - Electromagnetic force computation with the Eggshell method](http://bib.iem.rwth-aachen.de/IEMpublications/AltesBib/2010FHEggshell.pdf)
