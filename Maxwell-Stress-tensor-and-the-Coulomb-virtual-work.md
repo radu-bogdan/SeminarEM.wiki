@@ -19,3 +19,7 @@ $$\begin{align}
 J'(s) = J(s)\mathrm{div}(v)
 \end{align}$$
 
+Recall that
+
+
+
