@@ -1,1 +1,1 @@
- .
+We start by defining a deformation field $x(s)=x(0)+v(x,s)$
