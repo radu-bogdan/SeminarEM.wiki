@@ -5,3 +5,13 @@ Moreover, the deformation maps from a reference domain $\widehat\Omega$ to the p
 $$\begin{align}
 x(s) = m_s(\widehat x) = B(s)\widehat x + c(s)
 \end{align}$$
+
+We can then derive that
+
+$$\begin{align}
+v(x)=x'(s)=B'(s)\widehat x + c'(s) \qquad\Longrightarrow\qquad 
+Jv(x) = J(B'(s)m_s^{-1}(\cdot)+c'(s))(x) = B'(s)Jm_s^{-1}(x) = B'(s)B(s)^{-1}x
+\end{align}$$
+
+Furthermore, just as in the case of the Reynolds transport theorem, we obtain
+
