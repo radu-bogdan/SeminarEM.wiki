@@ -10,8 +10,12 @@ We can then derive that
 
 $$\begin{align}
 v(x)=x'(s)=B'(s)\widehat x + c'(s) \qquad\Longrightarrow\qquad 
-Jv(x) = J(B'(s)m_s^{-1}(\cdot)+c'(s))(x) = B'(s)Jm_s^{-1}(x) = B'(s)B(s)^{-1}x
+Jv(x) = J(B'(s)m_s^{-1}(\cdot)+c'(s))(x) = B'(s)J(m_s^{-1})(x) = B'(s)B(s)^{-1}x
 \end{align}$$
 
-Furthermore, just as in the case of the Reynolds transport theorem, we obtain
+Let $J(s) = \det B(s)$. Then, just as in the case of the Reynolds transport theorem, we obtain
+
+$$\begin{align}
+J'(s) = J(s)\mathrm{div}(v)
+\end{align}$$
 
