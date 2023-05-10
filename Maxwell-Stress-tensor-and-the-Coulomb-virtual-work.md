@@ -13,14 +13,14 @@ v(x)=x'(s)=B'(s)\widehat x + c'(s) \qquad\Longrightarrow\qquad
 Dv(x) = D(B'(s)m_s^{-1}(\cdot)+c'(s))(x) = B'(s)D(m_s^{-1})(x) = B'(s)B(s)^{-1}x
 \end{align}$$
 
-where $D(\cdot)$ denotes the Jacobian.
+where $D$ denotes the Jacobian.
 Let $J(s) = \det B(s)$. Then, just as in the case of the Reynolds transport theorem, we obtain
 
 $$\begin{align}
 J'(s) = J(s)\mathrm{div}(v)
 \end{align}$$
 
-Recall that the magnetic flux density $b$ induces the magnetic flux by
+see [wiki page](https://en.wikipedia.org/wiki/Reynolds_transport_theorem#Form_for_a_material_element) for the proof. Recall that the magnetic flux density $b$ induces the magnetic flux by
 
 $$\begin{align}
 \Phi_F = \int_F b\cdot n
