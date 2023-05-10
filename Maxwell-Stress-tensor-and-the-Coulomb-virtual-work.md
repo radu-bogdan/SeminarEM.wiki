@@ -19,7 +19,13 @@ $$\begin{align}
 J'(s) = J(s)\mathrm{div}(v)
 \end{align}$$
 
-Recall that
+Recall that the magnetic flux density $b$ induces the magnetic flux by
+
+$$\begin{align}
+\Phi_F = \int_F b\cdot n
+\end{align}$$
+
+While mapping back and forth from the reference domain, this quantity should remain invariant across linearly mapped surfaces. For this, we will utilize the contravariant Piola transformation for $H(div)$ functions.
 
 
 
