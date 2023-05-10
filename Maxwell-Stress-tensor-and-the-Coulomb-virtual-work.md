@@ -36,6 +36,20 @@ $$\begin{align*}
 &=-b(s,x(s)) \mathrm{div}(v) + (b(s,x(s)) \cdot \nabla)v + \partial_s b(s,x(s))
 \end{align*}$$
 
+Define the total magnetic energy
+
+$$\begin{align*}
+E(s,b(s,\cdot)) := \int_{\Omega(s)} \rho(b(s,x(s))\ dx(s)
+\end{align*}$$
+
+for some density function $\rho$. Then
+
+$$\begin{align*}
+F_{total}:=\frac{d}{ds}E(s,b(s,\cdot)) :&= \frac{d}{ds}\int_{\Omega(s)} \rho(b(s,x(s))\ dx(s) \\
+&=\int_{\widehat\Omega}
+\end{align*}$$
+
+
 From this, we of course obtain $\frac{d}{ds} b(s,x(s))\Big|_{s=0} = -b(x)\mathrm{div}(v) + (b(x) \cdot \nabla)v + \partial_s b(0,x)$
 
 
