@@ -23,17 +23,19 @@ J'(s) = J(s)\mathrm{div}(v)
 see [wiki page](https://en.wikipedia.org/wiki/Reynolds_transport_theorem#Form_for_a_material_element) for the proof. Recall that the magnetic flux density $b$ induces the magnetic flux by
 
 $$\begin{align}
-\Phi_F = \int_F b\cdot n
+\Phi(F) = \int_F b\cdot n
 \end{align}$$
 
-While mapping back and forth from the reference domain, this quantity should remain invariant across linearly mapped surfaces. For this, we will utilize the contravariant Piola transformation for $H(div)$ functions.
+While mapping back and forth from the reference domain, this quantity should remain invariant across linearly mapped surfaces. For this, we will utilize the contravariant Piola transformation for $H(div)$ functions to map the $b$ field back and forth.
 
 $$\begin{align*}
-\frac{d}{ds} b(s,x(s))\Big|_{s=t} &= \frac{d}{ds}\left(\frac1{J(s)}B(s)\widehat b(s,\widehat x)\right)\\
-&=\partial_s(J(s)^{-1})B(s)\widehat b(\widehat x) + J(s)^{-1}\partial_s B(s)\widehat b(s,\widehat x)\\
-&=-J(s)^{-1}\partial_s J(s) J(s)^{-1} B(s)\widehat b(\widehat x) + J(s)^{-1}\partial_s B(s)B(s)^{-1}B(s)\widehat b(s,\widehat x)\\
-&=-b(x) \mathrm{div}(v) + Dv(b(x)) \\
-&=-b(x) \mathrm{div}(v) + (b(x) \cdot \nabla)v
+\frac{d}{ds} b(s,x(s))\Big|_{s=s} &= \frac{d}{ds}\Big(\frac1{J(s)}B(s)\widehat b(s,\widehat x)\Big)\\
+&=\partial_s(J(s)^{-1})B(s)\widehat b(s,\widehat x) + J(s)^{-1}\partial_s B(s)\widehat b(s,\widehat x) + J(s)^{-1} B(s)\partial_s \widehat b(s,\widehat x)\\
+&=-J(s)^{-1}J'(s) J(s)^{-1} B(s)\widehat b(s,\widehat x) + J(s)^{-1}\partial_s B(s)B(s)^{-1}B(s)\widehat b(s,\widehat x) + J(s)^{-1} B(s)\partial_s \widehat b(s,\widehat x)\\
+&=-b(s,x(s)) \mathrm{div}(v) + Dv(b(x)) + \partial_s b(s,x(s)) \\
+&=-b(s,x(s)) \mathrm{div}(v) + (b(s,x(s)) \cdot \nabla)v + \partial_s b(s,x(s))
 \end{align*}$$
+
+From this, we of course obtain $\frac{d}{ds} b(s,x(s))\Big|_{s=0} = -b(x)\mathrm{div}(v) + (b(x) \cdot \nabla)v + \partial_s b(0,x)$
 
 
