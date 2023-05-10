@@ -32,8 +32,8 @@ $$\begin{align*}
 \frac{d}{ds} b(x(s)) &= \frac{d}{ds}\left(\frac1{J(s)}B(s)\widehat b(\widehat x)\right)\\
 &=\partial_s(J(s)^{-1})B(s)\widehat b(\widehat x) + J(s)^{-1}\partial_s B(s)\widehat b(\widehat x)\\
 &=-J(s)^{-1}\partial_s J(s) J(s)^{-1} B(s)\widehat b(\widehat x) + J(s)^{-1}\partial_s B(s)B(s)^{-1}B(s)\widehat b(\widehat x)\\
-&=-b(x) \div(v) + Dv(b(x)) \\
-&=-b(x) \div(v) + (b(x) \cdot \nabla)v
+&=-b(x) \mathrm{div}(v) + Dv(b(x)) \\
+&=-b(x) \mathrm{div}(v) + (b(x) \cdot \nabla)v
 \end{align*}$$
 
 
