@@ -39,7 +39,7 @@ $$\begin{align*}
 Define the total magnetic energy
 
 $$\begin{align*}
-E(s,b(s,\cdot)) := \int_{\Omega(s)} \rho(b(s,x(s))\ dx(s)
+E(s,b(s,\cdot)) := \int_{\Omega(s)} \rho(\mathrm{curl}\ a(s,x(s))-j(x(s))\cdot a(s,x(s))\ dx(s)
 \end{align*}$$
 
 for some density function $\rho$. Then
@@ -48,7 +48,8 @@ $$\begin{align*}
 \frac{d}{ds}E(s,b(s,\cdot)) &= \frac{d}{ds}\int_{\Omega(s)} \rho(b(s,x(s))\ dx(s) \\
 &=\int_{\widehat\Omega}\frac{d}{ds}[\rho(b(s,m_s(\widehat x)) J(s)] d\widehat x \\
 &=\int_{\widehat\Omega}\rho(b(s,m_s(\widehat x)) J'(s) d\widehat x + \int_{\widehat\Omega}\rho'(b(s,m_s(\widehat x))\frac{d}{ds} b(s,m_s(\widehat x)) J(s) d\widehat x \\
-&=\int_{\Omega}\rho(b(s,x(s))\mathrm{div}(v) \ dx(s) + \int_{\Omega}\rho'(b(s,x(s))[-b(s,x(s)) \mathrm{div}(v) + (b(s,x(s)) \cdot \nabla)v + \partial_s b(s,x(s))]J(s) dx(s)
+&=\int_{\Omega}\rho(b(s,x(s))\mathrm{div}(v) \ dx(s) + \int_{\Omega}\rho'(b(s,x(s))[-b(s,x(s)) \mathrm{div}(v) + (b(s,x(s)) \cdot \nabla)v + \partial_s b(s,x(s))]J(s) \ dx(s) \\
+&=\int_{\Omega} 
 \end{align*}$$
 
 
