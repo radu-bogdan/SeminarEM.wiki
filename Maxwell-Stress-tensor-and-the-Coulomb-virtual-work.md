@@ -10,9 +10,10 @@ We can then derive that
 
 $$\begin{align}
 v(x)=x'(s)=B'(s)\widehat x + c'(s) \qquad\Longrightarrow\qquad 
-Jv(x) = J(B'(s)m_s^{-1}(\cdot)+c'(s))(x) = B'(s)J(m_s^{-1})(x) = B'(s)B(s)^{-1}x
+Dv(x) = D(B'(s)m_s^{-1}(\cdot)+c'(s))(x) = B'(s)D(m_s^{-1})(x) = B'(s)B(s)^{-1}x
 \end{align}$$
 
+where $D(\cdot)$ denotes the Jacobian.
 Let $J(s) = \det B(s)$. Then, just as in the case of the Reynolds transport theorem, we obtain
 
 $$\begin{align}
