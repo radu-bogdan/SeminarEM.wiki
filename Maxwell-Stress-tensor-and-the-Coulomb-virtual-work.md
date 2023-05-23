@@ -1,7 +1,3 @@
----
-title: Maxwell stress tensor stuff
----
-
 Notation
 ========
 
