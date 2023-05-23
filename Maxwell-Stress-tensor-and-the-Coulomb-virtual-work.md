@@ -56,20 +56,20 @@ Then the derivative satisfies
 $$\begin{aligned}
 \frac{d}{ds}\widehat\rho(s,\widehat{x}) &= \frac{d}{ds}\Big(\rho(s,x)\widehat{J}(s,\widehat{x})\Big)
 =\frac{d}{ds}\rho(s,x)\widehat{J}(s,\widehat{x}) + \rho(s,x)\partial\_{s}\widehat{J}(s,\widehat{x}) \\
-&= \Big(\partial\_{s}\rho(s,x) + \nabla\_x \rho(s,x)\cdot x'(s) + \rho(s,x)\cdot \operatorname{div}\_x v(s,x) \Big)\widehat{J}(s,\widehat{x}) \\
-&= \Big(\partial\_{s}\rho(s,x) + \nabla\_x \rho(s,x)\cdot v(s,x) + \rho(s,x)\cdot \operatorname{div}\_x v(s,x) \Big)\widehat{J}(s,\widehat{x})\end{aligned}$$
+&= \Big(\partial\_{s}\rho(s,x) + \nabla\_x \rho(s,x)\cdot x'(s) + \rho(s,x)\cdot \text{div}\_x v(s,x) \Big)\widehat{J}(s,\widehat{x}) \\
+&= \Big(\partial\_{s}\rho(s,x) + \nabla\_x \rho(s,x)\cdot v(s,x) + \rho(s,x)\cdot \text{div}\_x v(s,x) \Big)\widehat{J}(s,\widehat{x})\end{aligned}$$
 
 by employing the product and chain rule. Then 
 
 $$\begin{aligned}
 &\frac{d}{ds}\int\_{\Omega(s)}\rho(s,x)\,dx =  \int\_{\widehat{\Omega}}\frac{d}{ds}\widehat\rho(s,\widehat{x})\,d\widehat{x}\\
-&=\int\_{\widehat{\Omega}}\Big(\partial\_{s}\rho(s,x) + \nabla\_x \rho(s,x)\cdot v(s,x) + \rho(s,x)\cdot \operatorname{div}\_x v(s,x) \Big)\widehat{J}(s,\widehat{x})\,d\widehat{x}\\
-&=\int\_{\Omega(s)}\partial\_{s}\rho(s,x) + \nabla\_x \rho(s,x)\cdot v(s,x) + \rho(s,x)\cdot \operatorname{div}\_x v(s,x)\,dx\end{aligned}$$
+&=\int\_{\widehat{\Omega}}\Big(\partial\_{s}\rho(s,x) + \nabla\_x \rho(s,x)\cdot v(s,x) + \rho(s,x)\cdot \text{div}\_x v(s,x) \Big)\widehat{J}(s,\widehat{x})\,d\widehat{x}\\
+&=\int\_{\Omega(s)}\partial\_{s}\rho(s,x) + \nabla\_x \rho(s,x)\cdot v(s,x) + \rho(s,x)\cdot \text{div}\_x v(s,x)\,dx\end{aligned}$$
 
 or without arguments in compact form: 
 
 $$\begin{aligned}
-\frac{d}{ds}\int\_{\Omega(s)}\rho = \int\_{\Omega(s)}\partial\_{s}\rho + \nabla\_x\rho\cdot v + \rho\operatorname{div}\_x v\end{aligned}$$
+\frac{d}{ds}\int\_{\Omega(s)}\rho = \int\_{\Omega(s)}\partial\_{s}\rho + \nabla\_x\rho\cdot v + \rho\text{div}\_x v\end{aligned}$$
 
 which is the known result. Easy, right?
 
@@ -110,7 +110,7 @@ b(s,x) := \frac{1}{\widehat{J}(s,\widehat{x})}\widehat{F}(s,\widehat{x})\widehat
 a(s,x) := \widehat{F}(s,\widehat{x})^{-\top} \widehat{a}(s,\widehat{x})\end{aligned}$$
 
 which follows from the corresponding Piola transformations for
-$H(\operatorname{div})$ and $H(\operatorname{curl})$. In particular,
+$H(\text{div})$ and $H(\text{curl})$. In particular,
 this implies that the derivatives satisfy the following:
 
 $$\begin{aligned}
@@ -121,14 +121,14 @@ $$\begin{aligned}
 where 
 
 $$\begin{aligned}
-(1) &=-\widehat{J}(s,\widehat{x})^{-1}\partial\_{s}\widehat{J}(s,\widehat{x}) \widehat{J}(s,\widehat{x})^{-1} \widehat{F}(s,\widehat{x})\widehat{b}(s,\widehat{x}) = - b(s,x)\operatorname{div}\_x v(s,x) \\
+(1) &=-\widehat{J}(s,\widehat{x})^{-1}\partial\_{s}\widehat{J}(s,\widehat{x}) \widehat{J}(s,\widehat{x})^{-1} \widehat{F}(s,\widehat{x})\widehat{b}(s,\widehat{x}) = - b(s,x)\text{div}\_x v(s,x) \\
 (2) & = \widehat{J}(s,\widehat{x})^{-1}\partial\_{s}\widehat{F}(s,\widehat{x})\widehat{F}(s,\widehat{x})^{-1}\widehat{F}(s,\widehat{x})\widehat{b}(s,\widehat{x}) = D\_x v(s,x) b(s,x)\\
 (3) &= \partial\_{s}b(s,x)\end{aligned}$$ 
 
 from which we infer that
 
 $$\begin{aligned}
-\frac{d}{ds}b(s,x) = -b(s,x)\operatorname{div}\_x v(s,x) + D\_x v(s,x) b(s,x) + \partial\_{s}b(s,x)\end{aligned}$$
+\frac{d}{ds}b(s,x) = -b(s,x)\text{div}\_x v(s,x) + D\_x v(s,x) b(s,x) + \partial\_{s}b(s,x)\end{aligned}$$
 
 Similarly, we derive 
 
@@ -147,20 +147,20 @@ to the standard transport theorem. We have
 $$\begin{aligned}
 \frac{d}{ds}\widehat\rho\Big(&\textcolor{red}{\frac{1}{\widehat{J}(s,\widehat{x})}\widehat{F}(s,\widehat{x})\,\widehat{b}(s,\widehat{x})},s,\widehat{x}\Big)= \frac{d}{ds}\Big(\rho(\textcolor{red}{b(s,x)},s,x)\widehat{J}(s,\widehat{x})\Big) \\
 &=\frac{d}{ds}\rho(\textcolor{red}{b(s,x)},s,x)\widehat{J}(s,\widehat{x}) + \rho(\textcolor{red}{b(s,x)},s,x)\partial\_{s}\widehat{J}(s,\widehat{x})\\
-&= \Big(\textcolor{red}{\partial\_{b}\rho\cdot\frac{d}{ds}b(s,x(s))} + \partial\_{s}\rho + \nabla\_x \rho\cdot v + \rho\cdot \operatorname{div}\_x v \Big)\widehat{J}(s,\widehat{x}) = (\star)\cdot\widehat{J}(s,\widehat{x})\end{aligned}$$
+&= \Big(\textcolor{red}{\partial\_{b}\rho\cdot\frac{d}{ds}b(s,x(s))} + \partial\_{s}\rho + \nabla\_x \rho\cdot v + \rho\cdot \text{div}\_x v \Big)\widehat{J}(s,\widehat{x}) = (\star)\cdot\widehat{J}(s,\widehat{x})\end{aligned}$$
 
 where we see that we only get one additional term to differentiate.
 Plugging in the term we derived in the previous section gives
 
 $$\begin{aligned}
-(\star) &= \textcolor{red}{\partial\_{b}\rho\cdot(-b\operatorname{div}\_x v + (D\_xv) b + \partial\_{s}b)} + \partial\_{s}\rho + \nabla\_x \rho\cdot v + \rho\cdot \operatorname{div}_x v \\
+(\star) &= \textcolor{red}{\partial\_{b}\rho\cdot(-b\text{div}\_x v + (D\_xv) b + \partial\_{s}b)} + \partial\_{s}\rho + \nabla\_x \rho\cdot v + \rho\cdot \text{div}_x v \\
 &=(\rho -\textcolor{red}{\partial\_{b}\rho\cdot b})\mathbb{Id}:\nabla\_x v + \textcolor{red}{\partial\_{b}\rho\cdot(D\_xv) b} + \textcolor{red}{\partial\_{b}\rho\cdot\partial\_{s}b} + \partial\_{s}\rho + \nabla\_x \rho\cdot v \\
 &=\Big((\rho -\textcolor{red}{\partial\_{b}\rho\cdot b})\mathbb{Id} + \textcolor{red}{b\otimes \partial\_{b}\rho} \Big):\nabla\_x v  + \textcolor{red}{\partial\_{b}\rho\cdot\partial\_{s}b} + \partial\_{s}\rho + \nabla\_x \rho\cdot v\end{aligned}$$
 
 Similarly, we get 
 
 $$\begin{aligned}
-\frac{d}{ds}\widehat\eta\left(\textcolor{red}{\widehat{F}(s,\widehat{x})^{-\top}\widehat{a}},s,\widehat{x}\right) &=\Big(\textcolor{red}{\partial\_{a}\eta\cdot\frac{d}{ds}a(s,x(s))} + \partial\_{s}\eta + \nabla\_x \eta\cdot v + \eta\cdot \operatorname{div}\_x v \Big)\widehat{J}(s,\widehat{x}) = (\dagger)\cdot \widehat{J}(s,\widehat{x})\end{aligned}$$
+\frac{d}{ds}\widehat\eta\left(\textcolor{red}{\widehat{F}(s,\widehat{x})^{-\top}\widehat{a}},s,\widehat{x}\right) &=\Big(\textcolor{red}{\partial\_{a}\eta\cdot\frac{d}{ds}a(s,x(s))} + \partial\_{s}\eta + \nabla\_x \eta\cdot v + \eta\cdot \text{div}\_x v \Big)\widehat{J}(s,\widehat{x}) = (\dagger)\cdot \widehat{J}(s,\widehat{x})\end{aligned}$$
 
 where 
 
@@ -175,10 +175,10 @@ From the above densities, we define the energy functional
 $$\begin{aligned}
 E(a,s) = \int\_{\Omega(s)}\rho(b(s,x),s,x)\,dx-\int\_{\Omega(s)}\eta(a(s,x),s,x)\,dx := E\_\rho(b,s) - E\_\eta(a,s)\end{aligned}$$
 
-where $b(s,x)=\operatorname{curl}\_x a(s,x)$. For any fixed $s = s^*$, we choose 
+where $b(s,x)=\text{curl}\_x a(s,x)$. For any fixed $s = s^*$, we choose 
 
 $$\begin{aligned}
-a^* = \mbox{argmin}\_{a}E(a,s^*)\qquad\text{with}\qquad b^*=\operatorname{curl}a^*\end{aligned}$$
+a^* = \mbox{argmin}\_{a}E(a,s^*)\qquad\text{with}\qquad b^*=\text{curl}a^*\end{aligned}$$
 
 Then, for the directional derivative 
 
@@ -188,7 +188,7 @@ $$\begin{aligned}
 we have that 
 
 $$\begin{aligned}
-0 = \nabla\_w^a E(a^*,s^*)= \int\_{\Omega(s)}\partial\_{b}\rho\cdot \operatorname{curl}w-\partial\_{a}\eta\cdot w\end{aligned}$$
+0 = \nabla\_w^a E(a^*,s^*)= \int\_{\Omega(s)}\partial\_{b}\rho\cdot \text{curl}w-\partial\_{a}\eta\cdot w\end{aligned}$$
 
 where of course $\partial\_{b}\rho=\partial\_{b}\rho(b^*(s^*,x),s^*,x)$
 and $\partial\_{a}\eta=\partial\_{a}\eta(a^*(s^*,x),s^*,x)$. Thus, $a^*$
@@ -300,23 +300,23 @@ Moreover, by observing how the terms in the determinant formula group,
 we see that 
 
 $$\begin{aligned}
-\det(\mathbb{Id}+\lambda T) = \prod\_i (1+\lambda\cdot T\_{ii}) + O(\lambda^2) =1+\lambda\cdot\operatorname{tr}(T) + O(\lambda^2)\end{aligned}$$
+\det(\mathbb{Id}+\lambda T) = \prod\_i (1+\lambda\cdot T\_{ii}) + O(\lambda^2) =1+\lambda\cdot\text{tr}(T) + O(\lambda^2)\end{aligned}$$
 
 from which we infer that
-$\nabla\_T\det(\mathbb{Id}) = \operatorname{tr}(T)$, again, by employing
+$\nabla\_T\det(\mathbb{Id}) = \text{tr}(T)$, again, by employing
 the Taylor expansion. Thus 
 
 $$\begin{aligned}
 \frac{d}{ds}\det(A(s)) &= \nabla\_{\partial\_{s}A(s)}\det(A(s)) = \det(A(s))\nabla\_{\partial\_{s}A(s)A^{-1}(s)}\det(\mathbb{Id}) \\
-&=\det(A(s))\operatorname{tr}\Big({\partial\_{s}A(s)A^{-1}(s)}\Big)\end{aligned}$$
+&=\det(A(s))\text{tr}\Big({\partial\_{s}A(s)A^{-1}(s)}\Big)\end{aligned}$$
 
 In our case, where $\widehat{J}(s,\widehat{x}) = \det A(s)$ and
 $A(s)=\widehat{F}(s,\widehat{x})$, we have 
 
 $$\begin{aligned}
-\operatorname{tr}\Big({\partial\_{s}A(s)A^{-1}(s)}\Big) = \operatorname{tr}\Big({\partial\_{s}\widehat{F}(s,\widehat{x})\widehat{F}(s,\widehat{x})^{-1}}\Big) = \operatorname{tr}\Big(D\_x v(s,x)\Big) = \operatorname{div}\_x v(s,x)\end{aligned}$$
+\text{tr}\Big({\partial\_{s}A(s)A^{-1}(s)}\Big) = \text{tr}\Big({\partial\_{s}\widehat{F}(s,\widehat{x})\widehat{F}(s,\widehat{x})^{-1}}\Big) = \text{tr}\Big(D\_x v(s,x)\Big) = \text{div}\_x v(s,x)\end{aligned}$$
 
 from which we ultimately derive that 
 
 $$\begin{aligned}
-\frac{d}{ds}\widehat{J}(s,\widehat{x}) = \widehat{J}(s,\widehat{x})\cdot \operatorname{div}\_x v(s,x)\end{aligned}$$
+\frac{d}{ds}\widehat{J}(s,\widehat{x}) = \widehat{J}(s,\widehat{x})\cdot \text{div}\_x v(s,x)\end{aligned}$$
