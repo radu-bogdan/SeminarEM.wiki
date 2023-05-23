@@ -30,7 +30,8 @@ Then
 $$\begin{aligned}
 D_x v(s,x) &= D_x (\widehat{v}(s,p^{-1}(s,x)) = \widehat{D}_{\widehat{x}} \widehat{v}(s,\widehat{x})D_x p^{-1}(s,x)  \\
 &= \widehat{D}_{\widehat{x}} \widehat{v}(s,\widehat{x})(\widehat{D}_{\widehat{x}} \widehat{p}(s,\widehat{x}))^{-1}= \partial_{s}\widehat{F}(s,\widehat{x}) \widehat{F}(s,\widehat{x})^{-1}\quad\text{and} \\
-\partial_{s}\widehat{J}(s,\widehat{x}) &= \widehat{J}(s,\widehat{x})\operatorname{div}_x v(s,x)\end{aligned}$$
+\partial_{s}\widehat{J}(s,\widehat{x}) &= \widehat{J}(s,\widehat{x})\text{div}_x v(s,x)
+\end{aligned}$$
 
 The second formula follows from Jacobi's formula, see the appendix in
 the end. Also, for vectors $h$ and $b$, we have 
