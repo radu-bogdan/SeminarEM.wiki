@@ -1,5 +1,4 @@
-Notation
-========
+# Notation
 
 Let $\widehat\Omega\subseteq\mathbb{R}^3$ be a reference domain
 comprised of points denoted by $\widehat{x}\in\widehat{\Omega}$.
@@ -39,8 +38,7 @@ the end. Also, for vectors $h$ and $b$, we have
 $$\begin{aligned}
 h\cdot (D\_x v)b = \sum\_j h\_j\sum\_i b\_i \partial\_{i}v\_j = (h\otimes b):D\_xv = (b\otimes h):\nabla\_x v\end{aligned}$$
 
-Reynolds transport theorem for a standard density
-=================================================
+# Reynolds transport theorem for a standard density
 
 Before we begin, let us briefly recall the proof of the Reynolds
 transport theorem. Let
@@ -81,19 +79,17 @@ the magnetostatic problem depend additionally on the $a$ and $b$ fields.
 We use red color to emphasize the additional dependencies in the
 following. Let
 $\widehat\rho:\textcolor{red}{\mathbb{R}^3}\times\mathbb{R}^+\times\widehat{\Omega}\to\mathbb{R}$
-on the reference configuration be given. We then define the displaced
-energy density
-$\rho:\textcolor{red}{\mathbb{R}^3}\times \mathbb{R}^+\times \Omega(s) \to \mathbb{R}$
+on the reference configuration be given. We then define the displaced energy density
+$\rho:\textcolor{red}{\mathbb{R}^3}\times \mathbb{R}^+\times \Omega(s) \to \mathbb{R}$ by 
 
-by $$\begin{aligned}
+$$\begin{aligned}
 \rho(\textcolor{red}{b},s,x):= \frac{1}{\widehat{J}(s,\widehat{x})}\widehat\rho\left(\textcolor{red}{\frac{1}{\widehat{J}(s,\widehat{x})}\widehat{F}(s,\widehat{x})\,\widehat{b}},s,\widehat{x}\right)\end{aligned}$$
 
 In a similar fashion, we define
 $\eta:\textcolor{red}{\mathbb{R}^3}\times \mathbb{R}^+\times \Omega(s) \to \mathbb{R}$
-and
-$\widehat\eta:\textcolor{red}{\mathbb{R}^3}\times \mathbb{R}^+\times\widehat{\Omega}\to\mathbb{R}$
+and $\widehat\eta:\textcolor{red}{\mathbb{R}^3}\times \mathbb{R}^+\times\widehat{\Omega}\to\mathbb{R}$ by 
 
-by $$\begin{aligned}
+$$\begin{aligned}
 \eta(\textcolor{red}{a},s,x):= \frac{1}{\widehat{J}(s,\widehat{x})}\widehat\eta\left(\textcolor{red}{\widehat{F}(s,\widehat{x})^{-\top}\widehat{a}},s,\widehat{x}\right)\end{aligned}$$
 
 Piola transformations and implications
@@ -175,10 +171,10 @@ From the above densities, we define the energy functional
 $$\begin{aligned}
 E(a,s) = \int\_{\Omega(s)}\rho(b(s,x),s,x)\,dx-\int\_{\Omega(s)}\eta(a(s,x),s,x)\,dx := E\_\rho(b,s) - E\_\eta(a,s)\end{aligned}$$
 
-where $b(s,x)=\text{curl}\_x a(s,x)$. For any fixed $s = s^*$, we choose 
+where $b(s,x)=\text{curl}\_x a(s,x)$. For any fixed $s = s^\*$, we choose 
 
 $$\begin{aligned}
-a^* = \mbox{argmin}\_{a}E(a,s^*)\qquad\text{with}\qquad b^*=\text{curl}a^*\end{aligned}$$
+a^\* = \mbox{argmin}\_{a}E(a,s^\*)\qquad\text{with}\qquad b^\*=\text{curl}a^\*\end{aligned}$$
 
 Then, for the directional derivative 
 
@@ -188,38 +184,38 @@ $$\begin{aligned}
 we have that 
 
 $$\begin{aligned}
-0 = \nabla\_w^a E(a^*,s^*)= \int\_{\Omega(s)}\partial\_{b}\rho\cdot \text{curl}w-\partial\_{a}\eta\cdot w\end{aligned}$$
+0 = \nabla\_w^a E(a^\*,s^\*)= \int\_{\Omega(s)}\partial\_{b}\rho\cdot \text{curl}w-\partial\_{a}\eta\cdot w\end{aligned}$$
 
-where of course $\partial\_{b}\rho=\partial\_{b}\rho(b^*(s^*,x),s^*,x)$
-and $\partial\_{a}\eta=\partial\_{a}\eta(a^*(s^*,x),s^*,x)$. Thus, $a^*$
+where of course $\partial\_{b}\rho=\partial\_{b}\rho(b^\*(s^\*,x),s^\*,x)$
+and $\partial\_{a}\eta=\partial\_{a}\eta(a^\*(s^\*,x),s^\*,x)$. Thus, $a^\*$
 is the solution to the corresponding variational problem. Later on, on
-the discrete level, $a^*\_h$ will be our finite element solution.
+the discrete level, $a^\*\_h$ will be our finite element solution.
 
 Energy derivatives
 ==================
 
-Plugging in our optimum $a^*$ (and the derived $b^*$) and
+Plugging in our optimum $a^\*$ (and the derived $b^\*$) and
 differentiating w.r.t. $s$ yields 
 
 $$\begin{aligned}
-\frac{d}{ds}E\_\rho(b^*,s) &= \frac{d}{ds}\int\_{\Omega(s)}\rho(b^*(s,x),s,x)\,dx \\
-& = \int\_{\widehat{\Omega}} \frac{d}{ds}\widehat\rho\left(\frac{1}{\widehat{J}(s,\widehat{x})}\widehat{F}(s,\widehat{x})\,\widehat{b}^*(s,\widehat{x}),s,\widehat{x}\right)\,d\widehat{x}= \int\_{\widehat{\Omega}} (\star)\widehat{J}(s,\widehat{x})\,d\widehat{x}\\
-& = \int\_{\Omega(s)} \Big((\rho -\partial\_{b}\rho\cdot b^*)\mathbb{Id} + b^*\otimes \partial\_{b}\rho\Big):\nabla\_x v  + \partial\_{b}\rho\cdot\partial\_{s}b^* + \partial\_{s}\rho + \nabla\_x \rho\cdot v \,dx(s)\end{aligned}$$
+\frac{d}{ds}E\_\rho(b^\*,s) &= \frac{d}{ds}\int\_{\Omega(s)}\rho(b^\*(s,x),s,x)\,dx \\
+& = \int\_{\widehat{\Omega}} \frac{d}{ds}\widehat\rho\left(\frac{1}{\widehat{J}(s,\widehat{x})}\widehat{F}(s,\widehat{x})\,\widehat{b}^\*(s,\widehat{x}),s,\widehat{x}\right)\,d\widehat{x}= \int\_{\widehat{\Omega}} (\star)\widehat{J}(s,\widehat{x})\,d\widehat{x}\\
+& = \int\_{\Omega(s)} \Big((\rho -\partial\_{b}\rho\cdot b^\*)\mathbb{Id} + b^\*\otimes \partial\_{b}\rho\Big):\nabla\_x v  + \partial\_{b}\rho\cdot\partial\_{s}b^\* + \partial\_{s}\rho + \nabla\_x \rho\cdot v \,dx(s)\end{aligned}$$
 
 Similarly, we obtain 
 
 $$\begin{aligned}
-\frac{d}{ds}E\_\eta(a^*,s) &= \int\_{\Omega(s)} \Big(\eta\mathbb{Id} - \partial\_{a}\eta\otimes a^* \Big):\nabla\_x v  + \partial\_{a}\eta\cdot\partial\_{s}a^* + \partial\_{s}\eta + \nabla\_x \eta\cdot v\,dx(s)\end{aligned}$$
+\frac{d}{ds}E\_\eta(a^\*,s) &= \int\_{\Omega(s)} \Big(\eta\mathbb{Id} - \partial\_{a}\eta\otimes a^\* \Big):\nabla\_x v  + \partial\_{a}\eta\cdot\partial\_{s}a^\* + \partial\_{s}\eta + \nabla\_x \eta\cdot v\,dx(s)\end{aligned}$$
 
 Altogether, we have 
 
 $$\begin{aligned}
-\frac{d}{ds}E(a^*,s) &= \int\_{\Omega(s)}\Big(\rho - \partial\_{b}\rho\cdot b^* - \eta\Big)\mathbb{Id}:\nabla\_x v(s,x) + \int\_{\Omega(s)} (b^*\otimes \partial\_{b}\rho + \partial\_{a}\eta\otimes a^*):\nabla\_x v(s,x) \\
+\frac{d}{ds}E(a^\*,s) &= \int\_{\Omega(s)}\Big(\rho - \partial\_{b}\rho\cdot b^\* - \eta\Big)\mathbb{Id}:\nabla\_x v(s,x) + \int\_{\Omega(s)} (b^\*\otimes \partial\_{b}\rho + \partial\_{a}\eta\otimes a^\*):\nabla\_x v(s,x) \\
 &+\int\_{\Omega(s)} \partial\_{s}\rho -\partial\_{s}\eta + \int\_{\Omega(s)}(\nabla\_x\rho-\nabla\_x\eta)\cdot v
-+\int\_{\Omega(s)} \partial\_{b}\rho\cdot\partial\_{s}b^* - \partial\_{a}\eta\cdot\partial\_{s}a^*\end{aligned}$$
++\int\_{\Omega(s)} \partial\_{b}\rho\cdot\partial\_{s}b^\* - \partial\_{a}\eta\cdot\partial\_{s}a^\*\end{aligned}$$
 
-The last term vanishes now since $a^*$ is the optimizer, see the
-previous section for $w:=a^*$.
+The last term vanishes now since $a^\*$ is the optimizer, see the
+previous section for $w:=a^\*$.
 
 Force and torque
 ================
@@ -229,14 +225,14 @@ force applied by the vector field $\widehat{v}$. By **definition**, we
 have 
 
 $$\begin{aligned}
-\widehat P(\widehat{v}):=\frac{d}{ds}E(a^*,s^*)\Big|\_{s^*=0}  &= \int\_{\widehat{\Omega}}\Big(\widehat\rho - \partial\_{b}\widehat\rho\cdot \widehat{b}^* - \widehat\eta\Big)\mathbb{Id}:\nabla\_{\widehat{x}} \widehat{v}(\widehat{x})\,d\widehat{x}\\
-&+ \int\_{\widehat{\Omega}} (\widehat{b}^*\otimes \partial\_{b}\widehat\rho + \partial\_{a}\widehat\eta\otimes \widehat{a}^*):\nabla_{\widehat{x}} \widehat{v}(\widehat{x})\,d\widehat{x}\\
+\widehat P(\widehat{v}):=\frac{d}{ds}E(a^\*,s^\*)\Big|\_{s^\*=0}  &= \int\_{\widehat{\Omega}}\Big(\widehat\rho - \partial\_{b}\widehat\rho\cdot \widehat{b}^\* - \widehat\eta\Big)\mathbb{Id}:\nabla\_{\widehat{x}} \widehat{v}(\widehat{x})\,d\widehat{x}\\
+&+ \int\_{\widehat{\Omega}} (\widehat{b}^\*\otimes \partial\_{b}\widehat\rho + \partial\_{a}\widehat\eta\otimes \widehat{a}^*):\nabla_{\widehat{x}} \widehat{v}(\widehat{x})\,d\widehat{x}\\
 &+\int\_{\widehat{\Omega}} \Big(\partial\_{s}\widehat\rho -\partial\_{s}\widehat\eta\Big) \,d\widehat{x}
 +\int\_{\Omega(s)}(\nabla\_x\widehat\rho-\nabla\_x\widehat\eta)\cdot v\,d\widehat{x}\end{aligned}$$
 
 where $\widehat{v}(\widehat{x})=\widehat{v}(0,\widehat{x})$,
-$\widehat\rho = \widehat\rho(\widehat{b}^*,\widehat{x}) = \rho(\widehat{b}^*(0,x),x,0)$,
-$\widehat\eta = \widehat\eta(\widehat{a}^*,\widehat{x}) = \eta(\widehat{a}^*(0,x),x,0)$,
+$\widehat\rho = \widehat\rho(\widehat{b}^\*,\widehat{x}) = \rho(\widehat{b}^\*(0,x),x,0)$,
+$\widehat\eta = \widehat\eta(\widehat{a}^\*,\widehat{x}) = \eta(\widehat{a}^\*(0,x),x,0)$,
 and so on. For computing the torque, we choose a special velocity field
 $$\begin{aligned}
 
