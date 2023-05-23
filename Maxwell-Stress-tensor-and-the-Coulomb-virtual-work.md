@@ -234,8 +234,8 @@ where $\widehat{v}(\widehat{x})=\widehat{v}(0,\widehat{x})$,
 $\widehat\rho = \widehat\rho(\widehat{b}^\*,\widehat{x}) = \rho(\widehat{b}^\*(0,x),x,0)$,
 $\widehat\eta = \widehat\eta(\widehat{a}^\*,\widehat{x}) = \eta(\widehat{a}^\*(0,x),x,0)$,
 and so on. For computing the torque, we choose a special velocity field
-$$\begin{aligned}
 
+$$\begin{aligned}
 \widehat{v}\_\omega(\widehat{x}) := \begin{cases}
 \omega\times \widehat r(\widehat{x}) \text{ in the rotor} \\
 (\omega\times \widehat r(\widehat{x}))\gamma \text{ in between}\\
@@ -260,25 +260,32 @@ $$\begin{aligned}
 
 which we use for computation.
 
-Example
-=======
+# Example
 
-If the material law is linear, then $$\begin{aligned}
-\widehat\rho(\widehat{b}^*,0,\widehat{x}) = \frac1{2\mu}|\widehat{b}^*|^2, \qquad \widehat\eta(\widehat{a}^*,0,\widehat{x}) = 0\end{aligned}$$
+If the material law is linear, then 
+
+$$\begin{aligned}
+\widehat\rho(\widehat{b}^\*,0,\widehat{x}) = \frac1{2\mu}|\widehat{b}^\*|^2, \qquad \widehat\eta(\widehat{a}^\*,0,\widehat{x}) = 0\end{aligned}$$
+
 from which it follows that $\nabla\_{\widehat{x}}\widehat\rho$,
 $\partial\_{s}\widehat\rho$, $\widehat\eta$,
 $\nabla\_{\widehat{x}}\widehat\eta$, $\partial\_{s}\widehat\eta$ and
 $\partial\_{a}\widehat\eta$ vanish,
-$\partial\_{b}\widehat\rho = \frac1\mu \widehat{b}^* =: \widehat{h}^*$,
-and $$\begin{aligned}
-|T||\omega| &= \int\_{\widehat{\Omega}}\Big(\widehat\rho - \widehat{h}\cdot \widehat{b}\Big)\mathbb{Id}:\nabla\_{\widehat{x}} \widehat{v}\_\omega(\widehat{x}) + \int\_{\widehat{\Omega}} (\widehat{b}\otimes \widehat{h}):\nabla\_{\widehat{x}} \widehat{v}\_\omega(\widehat{x})\end{aligned}$$
+$\partial\_{b}\widehat\rho = \frac1\mu \widehat{b}^\* =: \widehat{h}^\*$,
+and 
+
+$$\begin{aligned}
+|T||\omega| &= \int\_{\widehat{\Omega}}\Big(\widehat\rho - \widehat{h}\cdot \widehat{b}\Big)\mathbb{I}:\nabla\_{\widehat{x}} \widehat{v}\_\omega(\widehat{x}) + \int\_{\widehat{\Omega}} (\widehat{b}\otimes \widehat{h}):\nabla\_{\widehat{x}} \widehat{v}\_\omega(\widehat{x})\end{aligned}$$
+
 which is the \"standard\" stress tensor we know. If, for example,
-$\mu=\mu(\widehat{x})$, then we additionaly get $$\begin{aligned}
+$\mu=\mu(\widehat{x})$, then we additionally get 
+
+$$\begin{aligned}
 |T||\omega| \mathrel{{+}{=}} \int\_{\widehat{\Omega}} \nabla\_x\widehat\rho\cdot v\end{aligned}$$
+
 and so on ...
 
-Appendix: Jacobi's formula
-==========================
+# Appendix: Jacobi's formula
 
 Introduce the directional derivative 
 
@@ -286,7 +293,7 @@ $$\begin{aligned}
 \nabla\_T \det(A):=\lim\_\lambda \frac{1}{\lambda}\Big(\det(A+\lambda T)-\det(A)\Big)    \end{aligned}$$
 
 Clearly, by division, we have
-$\nabla\_T\det(A) = \det(A)\nabla\_{TA^{-1}}\det(AA^{-1}) = \det(A)\nabla\_{TA^{-1}}\det(\mathbb{Id})$.
+$\nabla\_T\det(A) = \det(A)\nabla\_{TA^{-1}}\det(AA^{-1}) = \det(A)\nabla\_{TA^{-1}}\det(\mathbb{I})$.
 Also, one can verify by Taylor expansion that 
 
 $$\begin{aligned}
@@ -296,14 +303,14 @@ Moreover, by observing how the terms in the determinant formula group,
 we see that 
 
 $$\begin{aligned}
-\det(\mathbb{Id}+\lambda T) = \prod\_i (1+\lambda\cdot T\_{ii}) + O(\lambda^2) =1+\lambda\cdot\text{tr}(T) + O(\lambda^2)\end{aligned}$$
+\det(\mathbb{I}+\lambda T) = \prod\_i (1+\lambda\cdot T\_{ii}) + O(\lambda^2) =1+\lambda\cdot\text{tr}(T) + O(\lambda^2)\end{aligned}$$
 
 from which we infer that
-$\nabla\_T\det(\mathbb{Id}) = \text{tr}(T)$, again, by employing
+$\nabla\_T\det(\mathbb{I}) = \text{tr}(T)$, again, by employing
 the Taylor expansion. Thus 
 
 $$\begin{aligned}
-\frac{d}{ds}\det(A(s)) &= \nabla\_{\partial\_{s}A(s)}\det(A(s)) = \det(A(s))\nabla\_{\partial\_{s}A(s)A^{-1}(s)}\det(\mathbb{Id}) \\
+\frac{d}{ds}\det(A(s)) &= \nabla\_{\partial\_{s}A(s)}\det(A(s)) = \det(A(s))\nabla\_{\partial\_{s}A(s)A^{-1}(s)}\det(\mathbb{I}) \\
 &=\det(A(s))\text{tr}\Big({\partial\_{s}A(s)A^{-1}(s)}\Big)\end{aligned}$$
 
 In our case, where $\widehat{J}(s,\widehat{x}) = \det A(s)$ and
