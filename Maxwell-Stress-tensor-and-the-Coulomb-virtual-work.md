@@ -150,8 +150,8 @@ Plugging in the term we derived in the previous section gives
 
 $$\begin{aligned}
 (\star) &= \textcolor{red}{\partial\_{b}\rho\cdot(-b\text{div}\_x v + (D\_xv) b + \partial\_{s}b)} + \partial\_{s}\rho + \nabla\_x \rho\cdot v + \rho\cdot \text{div}_x v \\
-&=(\rho -\textcolor{red}{\partial\_{b}\rho\cdot b})\mathbb{Id}:\nabla\_x v + \textcolor{red}{\partial\_{b}\rho\cdot(D\_xv) b} + \textcolor{red}{\partial\_{b}\rho\cdot\partial\_{s}b} + \partial\_{s}\rho + \nabla\_x \rho\cdot v \\
-&=\Big((\rho -\textcolor{red}{\partial\_{b}\rho\cdot b})\mathbb{Id} + \textcolor{red}{b\otimes \partial\_{b}\rho} \Big):\nabla\_x v  + \textcolor{red}{\partial\_{b}\rho\cdot\partial\_{s}b} + \partial\_{s}\rho + \nabla\_x \rho\cdot v\end{aligned}$$
+&=(\rho -\textcolor{red}{\partial\_{b}\rho\cdot b})\mathbb{I}:\nabla\_x v + \textcolor{red}{\partial\_{b}\rho\cdot(D\_xv) b} + \textcolor{red}{\partial\_{b}\rho\cdot\partial\_{s}b} + \partial\_{s}\rho + \nabla\_x \rho\cdot v \\
+&=\Big((\rho -\textcolor{red}{\partial\_{b}\rho\cdot b})\mathbb{I} + \textcolor{red}{b\otimes \partial\_{b}\rho} \Big):\nabla\_x v  + \textcolor{red}{\partial\_{b}\rho\cdot\partial\_{s}b} + \partial\_{s}\rho + \nabla\_x \rho\cdot v\end{aligned}$$
 
 Similarly, we get 
 
@@ -161,7 +161,7 @@ $$\begin{aligned}
 where 
 
 $$\begin{aligned}
-(\dagger) &= \Big(\eta\mathbb{Id} - \textcolor{red}{\partial\_{a}\eta\otimes a} \Big):\nabla\_x v  + \textcolor{red}{\partial\_{a}\eta\cdot\partial\_{s}a} + \partial\_{s}\eta + \nabla\_x \eta\cdot v\end{aligned}$$
+(\dagger) &= \Big(\eta\mathbb{I} - \textcolor{red}{\partial\_{a}\eta\otimes a} \Big):\nabla\_x v  + \textcolor{red}{\partial\_{a}\eta\cdot\partial\_{s}a} + \partial\_{s}\eta + \nabla\_x \eta\cdot v\end{aligned}$$
 
 Energy and its minimizers
 =========================
@@ -200,17 +200,17 @@ differentiating w.r.t. $s$ yields
 $$\begin{aligned}
 \frac{d}{ds}E\_\rho(b^\*,s) &= \frac{d}{ds}\int\_{\Omega(s)}\rho(b^\*(s,x),s,x)\,dx \\
 & = \int\_{\widehat{\Omega}} \frac{d}{ds}\widehat\rho\left(\frac{1}{\widehat{J}(s,\widehat{x})}\widehat{F}(s,\widehat{x})\,\widehat{b}^\*(s,\widehat{x}),s,\widehat{x}\right)\,d\widehat{x}= \int\_{\widehat{\Omega}} (\star)\widehat{J}(s,\widehat{x})\,d\widehat{x}\\
-& = \int\_{\Omega(s)} \Big((\rho -\partial\_{b}\rho\cdot b^\*)\mathbb{Id} + b^\*\otimes \partial\_{b}\rho\Big):\nabla\_x v  + \partial\_{b}\rho\cdot\partial\_{s}b^\* + \partial\_{s}\rho + \nabla\_x \rho\cdot v \,dx(s)\end{aligned}$$
+& = \int\_{\Omega(s)} \Big((\rho -\partial\_{b}\rho\cdot b^\*)\mathbb{I} + b^\*\otimes \partial\_{b}\rho\Big):\nabla\_x v  + \partial\_{b}\rho\cdot\partial\_{s}b^\* + \partial\_{s}\rho + \nabla\_x \rho\cdot v \,dx(s)\end{aligned}$$
 
 Similarly, we obtain 
 
 $$\begin{aligned}
-\frac{d}{ds}E\_\eta(a^\*,s) &= \int\_{\Omega(s)} \Big(\eta\mathbb{Id} - \partial\_{a}\eta\otimes a^\* \Big):\nabla\_x v  + \partial\_{a}\eta\cdot\partial\_{s}a^\* + \partial\_{s}\eta + \nabla\_x \eta\cdot v\,dx(s)\end{aligned}$$
+\frac{d}{ds}E\_\eta(a^\*,s) &= \int\_{\Omega(s)} \Big(\eta\mathbb{I} - \partial\_{a}\eta\otimes a^\* \Big):\nabla\_x v  + \partial\_{a}\eta\cdot\partial\_{s}a^\* + \partial\_{s}\eta + \nabla\_x \eta\cdot v\,dx(s)\end{aligned}$$
 
 Altogether, we have 
 
 $$\begin{aligned}
-\frac{d}{ds}E(a^\*,s) &= \int\_{\Omega(s)}\Big(\rho - \partial\_{b}\rho\cdot b^\* - \eta\Big)\mathbb{Id}:\nabla\_x v(s,x) + \int\_{\Omega(s)} (b^\*\otimes \partial\_{b}\rho + \partial\_{a}\eta\otimes a^\*):\nabla\_x v(s,x) \\
+\frac{d}{ds}E(a^\*,s) &= \int\_{\Omega(s)}\Big(\rho - \partial\_{b}\rho\cdot b^\* - \eta\Big)\mathbb{I}:\nabla\_x v(s,x) + \int\_{\Omega(s)} (b^\*\otimes \partial\_{b}\rho + \partial\_{a}\eta\otimes a^\*):\nabla\_x v(s,x) \\
 &+\int\_{\Omega(s)} \partial\_{s}\rho -\partial\_{s}\eta + \int\_{\Omega(s)}(\nabla\_x\rho-\nabla\_x\eta)\cdot v
 +\int\_{\Omega(s)} \partial\_{b}\rho\cdot\partial\_{s}b^\* - \partial\_{a}\eta\cdot\partial\_{s}a^\*\end{aligned}$$
 
@@ -225,7 +225,7 @@ force applied by the vector field $\widehat{v}$. By **definition**, we
 have 
 
 $$\begin{aligned}
-\widehat P(\widehat{v}):=\frac{d}{ds}E(a^\*,s^\*)\Big|\_{s^\*=0}  &= \int\_{\widehat{\Omega}}\Big(\widehat\rho - \partial\_{b}\widehat\rho\cdot \widehat{b}^\* - \widehat\eta\Big)\mathbb{Id}:\nabla\_{\widehat{x}} \widehat{v}(\widehat{x})\,d\widehat{x}\\
+\widehat P(\widehat{v}):=\frac{d}{ds}E(a^\*,s^\*)\Big|\_{s^\*=0}  &= \int\_{\widehat{\Omega}}\Big(\widehat\rho - \partial\_{b}\widehat\rho\cdot \widehat{b}^\* - \widehat\eta\Big)\mathbb{I}:\nabla\_{\widehat{x}} \widehat{v}(\widehat{x})\,d\widehat{x}\\
 &+ \int\_{\widehat{\Omega}} (\widehat{b}^\*\otimes \partial\_{b}\widehat\rho + \partial\_{a}\widehat\eta\otimes \widehat{a}^*):\nabla_{\widehat{x}} \widehat{v}(\widehat{x})\,d\widehat{x}\\
 &+\int\_{\widehat{\Omega}} \Big(\partial\_{s}\widehat\rho -\partial\_{s}\widehat\eta\Big) \,d\widehat{x}
 +\int\_{\Omega(s)}(\nabla\_x\widehat\rho-\nabla\_x\widehat\eta)\cdot v\,d\widehat{x}\end{aligned}$$
