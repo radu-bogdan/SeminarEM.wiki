@@ -52,10 +52,10 @@ $$\begin{aligned}
 Then the derivative satisfies 
 
 $$\begin{aligned}
-\frac{d}{ds}\widehat\rho(s,\widehat{x}) &= \frac{d}{ds}\Big(\rho(s,x)\widehat{J}(s,\widehat{x})\Big)
-=\frac{d}{ds}\rho(s,x)\widehat{J}(s,\widehat{x}) + \rho(s,x)\partial\_{s}\widehat{J}(s,\widehat{x}) \\
-&= \Big(\partial\_{s}\rho(s,x) + \nabla\_x \rho(s,x)\cdot x'(s) + \rho(s,x)\cdot \text{div}\_x v(s,x) \Big)\widehat{J}(s,\widehat{x}) \\
-&= \Big(\partial\_{s}\rho(s,x) + \nabla\_x \rho(s,x)\cdot v(s,x) + \rho(s,x)\cdot \text{div}\_x v(s,x) \Big)\widehat{J}(s,\widehat{x})\end{aligned}$$
+\frac{d}{ds}\widehat\rho(s,\widehat{x}) &= \frac{d}{ds}\Big(\rho(s,x(s))\widehat{J}(s,\widehat{x})\Big)
+=\frac{d}{ds}\rho(s,x(s))\widehat{J}(s,\widehat{x}) + \rho(s,x(s))\partial\_{s}\widehat{J}(s,\widehat{x}) \\
+&= \Big(\partial\_{s}\rho(s,x(s)) + \nabla\_x \rho(s,x(s))\cdot x'(s) + \rho(s,x(s))\cdot \text{div}\_x v(s,x(s)) \Big)\widehat{J}(s,\widehat{x}) \\
+&= \Big(\partial\_{s}\rho(s,x(s)) + \nabla\_x \rho(s,x(s))\cdot v(s,x) + \rho(s,x(s))\cdot \text{div}\_x v(s,x(s)) \Big)\widehat{J}(s,\widehat{x})\end{aligned}$$
 
 by employing the product and chain rule. Then 
 
